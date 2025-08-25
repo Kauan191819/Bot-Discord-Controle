@@ -1,0 +1,64 @@
+Objetivo: Um bot do Discord que registra despesas na sua planilha Google Sheets.
+
+Nome do Bot: Bot.controle
+
+Funcionalidade Principal: O bot deve receber um comando do usuário e enviar as informações para o Google Apps Script, que por sua vez, preencherá as colunas B, C, D, E e F da aba "Controle Financeiro".
+
+Lógica de Alocação: A alocação da despesa na planilha será baseada na coluna G ("Mês Comp."). O bot procurará por uma linha que corresponda ao mês informado (ex: 2025-09) e que tenha a célula da coluna B ("Descrição") vazia para preencher os dados.
+
+Dados a serem capturados pelo bot:
+
+Coluna B: Descrição (ex: "anel")
+
+Coluna C: Valor Total (ex: "200,00")
+
+Coluna D: Parcelado? (ex: "Sim" ou "Não")
+
+Coluna E: Nº Parcelas (ex: "0" se não for parcelado, "10" se for)
+
+Coluna F: Mês Compra (ex: "2025-09")
+
+Plano de Configuração
+Para construir isso, vamos dividir a configuração em duas partes: o lado do Google Apps Script e o lado do Replit.
+
+Parte 1: O Google Apps Script (Back-end)
+O script será o responsável por receber os dados do seu bot e fazer a mágica na planilha.
+
+Passos:
+
+Crie um novo projeto no Apps Script.
+
+Abra o editor de código e cole o script completo que lida com a lógica de alocação. Ele receberá os dados enviados pelo bot e irá:
+
+Procurar a primeira linha vazia na coluna B que tenha o mês de competência correspondente na coluna G.
+
+Preencher as colunas B, C, D, E e F com os dados que o bot enviou.
+
+Retornar uma mensagem de sucesso para o bot.
+
+Implante o projeto como um App da Web. Isso gerará a URL que o bot precisará para se comunicar.
+
+Parte 2: O Bot do Discord no Replit (Front-end)
+Aqui é onde o seu bot irá rodar e interagir com os usuários no Discord.
+
+Passos:
+
+Crie um novo projeto em branco no Replit.
+
+Crie os arquivos de código: main.py, bot.py e os outros arquivos necessários para a lógica do bot.
+
+Crie o arquivo .env para armazenar o token do seu bot e a URL do Apps Script que você vai gerar.
+
+Codifique o bot para:
+
+Conectar-se ao Discord.
+
+Criar um comando (ex: !registrar).
+
+Quando o comando for usado, extrair os 5 campos que você precisa.
+
+Enviar esses dados para a URL do App da Web do Apps Script.
+
+Em resumo, a comunicação será assim:
+
+Comando no Discord ➡️ Bot no Replit ➡️ Webhook com a URL do Apps Script ➡️ Script na sua Planilha ➡️ Dados preenchidos nas colunas corretas

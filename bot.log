@@ -1,0 +1,546 @@
+2025-08-21 20:27:32,854 - __main__ - ERROR - DISCORD_BOT_TOKEN não encontrado nas variáveis de ambiente
+2025-08-21 20:27:32,854 - __main__ - INFO - Bot finalizado
+2025-08-21 20:29:29,848 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 20:29:29,848 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 20:29:29,849 - discord.client - INFO - logging in using static token
+2025-08-21 20:29:30,605 - bot - INFO - Sincronizados 0 comando(s) slash
+2025-08-21 20:29:31,011 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: f4afa359c570ae42d89321ec29d9b67e).
+2025-08-21 20:29:33,014 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-21 20:29:33,014 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-21 20:30:01,245 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 20:30:01,245 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 20:30:01,245 - discord.client - INFO - logging in using static token
+2025-08-21 20:30:01,823 - bot - INFO - Sincronizados 0 comando(s) slash
+2025-08-21 20:30:02,060 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 0bafd4323f11a0469915344701a2d423).
+2025-08-21 20:30:04,066 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-21 20:30:04,066 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-21 20:33:57,254 - bot - ERROR - Erro no comando: Command "registrar" is not found
+2025-08-21 20:41:59,467 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 20:41:59,467 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 20:41:59,467 - discord.client - INFO - logging in using static token
+2025-08-21 20:42:00,065 - bot - INFO - Sincronizados 0 comando(s) slash
+2025-08-21 20:42:00,322 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 950dc1f643a3b5b7484fc3af90c527a6).
+2025-08-21 20:42:02,326 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-21 20:42:02,328 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-21 22:30:38,577 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 22:30:38,577 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 22:30:38,578 - discord.client - INFO - logging in using static token
+2025-08-21 22:30:39,287 - bot - INFO - Sincronizados 0 comando(s) slash
+2025-08-21 22:30:39,533 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 10014d9db0871e18a9a903b541811735).
+2025-08-21 22:30:41,541 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-21 22:30:41,541 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-21 22:30:48,162 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 22:30:48,162 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 22:30:48,162 - discord.client - INFO - logging in using static token
+2025-08-21 22:31:31,917 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 22:31:31,918 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 22:31:31,918 - discord.client - INFO - logging in using static token
+2025-08-21 22:31:32,808 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 22:31:32,808 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 22:31:32,809 - discord.client - INFO - logging in using static token
+2025-08-21 22:31:33,350 - discord.http - WARNING - We are being rate limited. PUT https://discord.com/api/v10/applications/1407747933184458822/commands responded with 429. Retrying in 5.96 seconds.
+2025-08-21 22:32:09,352 - bot - INFO - Sincronizados 0 comando(s) slash
+2025-08-21 22:32:09,752 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 3afbeea83da2182f96b0ecda434cb25e).
+2025-08-21 22:32:11,755 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-21 22:32:11,755 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-21 22:32:39,330 - bot - INFO - Sincronizados 0 comando(s) slash
+2025-08-21 22:32:39,537 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 1ffa30ee21e81098207e5fdef0cb76b2).
+2025-08-21 22:32:41,540 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-21 22:32:41,540 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-21 22:35:12,507 - bot - ERROR - Erro no comando: Command "registrar" is not found
+2025-08-21 22:35:12,511 - bot - ERROR - Erro no comando: Command "registrar" is not found
+2025-08-21 22:42:44,073 - bot - ERROR - Erro no comando: Command "registrar" is not found
+2025-08-21 22:42:44,078 - bot - ERROR - Erro no comando: Command "registrar" is not found
+2025-08-21 22:48:13,879 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 1ffa30ee21e81098207e5fdef0cb76b2.
+2025-08-21 23:10:13,447 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 23:10:13,448 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 23:10:13,448 - discord.client - INFO - logging in using static token
+2025-08-21 23:10:13,996 - bot - INFO - Sincronizados 0 comando(s) slash
+2025-08-21 23:10:14,377 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 89013cc236ec35c5e51ab164f939a473).
+2025-08-21 23:10:16,380 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-21 23:10:16,380 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-21 23:10:21,876 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 23:10:21,876 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 23:10:21,876 - discord.client - INFO - logging in using static token
+2025-08-21 23:11:14,016 - bot - INFO - Sincronizados 0 comando(s) slash
+2025-08-21 23:11:14,269 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: b18f1d6e57aed2028ccb9bf2728b53ba).
+2025-08-21 23:11:16,272 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-21 23:11:16,272 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-21 23:15:35,084 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 23:15:35,085 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 23:15:35,085 - discord.client - INFO - logging in using static token
+2025-08-21 23:15:35,625 - bot - INFO - Sincronizados 0 comando(s) slash
+2025-08-21 23:15:35,820 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: b2141c1cf4bc2425da463de9844b97e7).
+2025-08-21 23:15:37,824 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-21 23:15:37,825 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-21 23:15:40,611 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 23:15:40,619 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 23:15:40,626 - discord.client - INFO - logging in using static token
+2025-08-21 23:16:35,662 - bot - INFO - Sincronizados 0 comando(s) slash
+2025-08-21 23:16:35,917 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: e0ddff74c66f1461e0a61592d421e084).
+2025-08-21 23:16:37,951 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-21 23:16:37,951 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-21 23:29:31,142 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 23:29:31,142 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 23:29:31,142 - discord.client - INFO - logging in using static token
+2025-08-21 23:29:31,686 - bot - INFO - Sincronizados 0 comando(s) slash
+2025-08-21 23:29:32,018 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 14d6a8047c78bdc3b600b364d52552a0).
+2025-08-21 23:29:42,259 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 23:29:42,259 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 23:29:42,260 - discord.client - INFO - logging in using static token
+2025-08-21 23:29:46,994 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 23:29:46,994 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 23:29:46,994 - discord.client - INFO - logging in using static token
+2025-08-21 23:29:47,552 - discord.http - WARNING - We are being rate limited. PUT https://discord.com/api/v10/applications/1407747933184458822/commands responded with 429. Retrying in 14.12 seconds.
+2025-08-21 23:30:31,734 - bot - INFO - Sincronizados 0 comando(s) slash
+2025-08-21 23:30:31,960 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 11329866420556a069872d7775bab1f0).
+2025-08-21 23:30:33,963 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-21 23:30:33,963 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-21 23:31:01,774 - bot - INFO - Sincronizados 0 comando(s) slash
+2025-08-21 23:31:02,110 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: bad295f8791b046a5a23652f09822cda).
+2025-08-21 23:31:04,113 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-21 23:31:04,113 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-21 23:38:52,645 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 23:38:52,645 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 23:38:52,645 - discord.client - INFO - logging in using static token
+2025-08-21 23:38:53,152 - cogs.expense_commands - INFO - Comandos do cog ExpenseCommands adicionados e sincronizados.
+2025-08-21 23:38:53,153 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-21 23:38:53,352 - __main__ - ERROR - Erro fatal ao iniciar o bot: Shard ID None is requesting privileged intents that have not been explicitly enabled in the developer portal. It is recommended to go to https://discord.com/developers/applications/ and explicitly enable the privileged intents within your application's page. If this is not possible, then consider disabling the privileged intents instead.
+2025-08-21 23:38:53,353 - __main__ - INFO - Bot finalizado
+2025-08-21 23:38:53,365 - asyncio - ERROR - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x7fc7be590ec0>, 10716.036719102)])']
+connector: <aiohttp.connector.TCPConnector object at 0x7fc7c03adf10>
+2025-08-21 23:39:08,453 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 23:39:08,453 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 23:39:08,453 - discord.client - INFO - logging in using static token
+2025-08-21 23:39:08,851 - cogs.expense_commands - INFO - Comandos do cog ExpenseCommands adicionados e sincronizados.
+2025-08-21 23:39:08,851 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-21 23:39:09,090 - __main__ - ERROR - Erro fatal ao iniciar o bot: Shard ID None is requesting privileged intents that have not been explicitly enabled in the developer portal. It is recommended to go to https://discord.com/developers/applications/ and explicitly enable the privileged intents within your application's page. If this is not possible, then consider disabling the privileged intents instead.
+2025-08-21 23:39:09,090 - __main__ - INFO - Bot finalizado
+2025-08-21 23:39:09,103 - asyncio - ERROR - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x7fe80a2c8e50>, 10731.736789784)])']
+connector: <aiohttp.connector.TCPConnector object at 0x7fe80a2e9dd0>
+2025-08-21 23:39:10,245 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 23:39:10,245 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 23:39:10,245 - discord.client - INFO - logging in using static token
+2025-08-21 23:39:10,695 - cogs.expense_commands - INFO - Comandos do cog ExpenseCommands adicionados e sincronizados.
+2025-08-21 23:39:10,698 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-21 23:39:10,900 - __main__ - ERROR - Erro fatal ao iniciar o bot: Shard ID None is requesting privileged intents that have not been explicitly enabled in the developer portal. It is recommended to go to https://discord.com/developers/applications/ and explicitly enable the privileged intents within your application's page. If this is not possible, then consider disabling the privileged intents instead.
+2025-08-21 23:39:10,900 - __main__ - INFO - Bot finalizado
+2025-08-21 23:39:10,916 - asyncio - ERROR - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x7f9b7c9d4ec0>, 10733.58053661)])']
+connector: <aiohttp.connector.TCPConnector object at 0x7f9b7d612c50>
+2025-08-21 23:39:11,237 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 23:39:11,237 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 23:39:11,237 - discord.client - INFO - logging in using static token
+2025-08-21 23:39:11,685 - cogs.expense_commands - INFO - Comandos do cog ExpenseCommands adicionados e sincronizados.
+2025-08-21 23:39:11,685 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-21 23:39:14,012 - discord.gateway - INFO - Shard ID None session has been invalidated.
+2025-08-21 23:39:14,651 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 23:39:14,651 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 23:39:14,652 - discord.client - INFO - logging in using static token
+2025-08-21 23:39:15,044 - cogs.expense_commands - INFO - Comandos do cog ExpenseCommands adicionados e sincronizados.
+2025-08-21 23:39:15,044 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-21 23:39:15,492 - __main__ - ERROR - Erro fatal ao iniciar o bot: Shard ID None is requesting privileged intents that have not been explicitly enabled in the developer portal. It is recommended to go to https://discord.com/developers/applications/ and explicitly enable the privileged intents within your application's page. If this is not possible, then consider disabling the privileged intents instead.
+2025-08-21 23:39:15,493 - __main__ - INFO - Bot finalizado
+2025-08-21 23:39:15,509 - asyncio - ERROR - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x7f05cc198ec0>, 10737.929795601)])']
+connector: <aiohttp.connector.TCPConnector object at 0x7f05ccdab110>
+2025-08-21 23:39:17,462 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 23:39:17,462 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 23:39:17,462 - discord.client - INFO - logging in using static token
+2025-08-21 23:39:18,191 - cogs.expense_commands - INFO - Comandos do cog ExpenseCommands adicionados e sincronizados.
+2025-08-21 23:39:18,192 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-21 23:39:19,020 - discord.gateway - INFO - Shard ID None session has been invalidated.
+2025-08-21 23:39:19,202 - __main__ - ERROR - Erro fatal ao iniciar o bot: Shard ID None is requesting privileged intents that have not been explicitly enabled in the developer portal. It is recommended to go to https://discord.com/developers/applications/ and explicitly enable the privileged intents within your application's page. If this is not possible, then consider disabling the privileged intents instead.
+2025-08-21 23:39:19,203 - __main__ - INFO - Bot finalizado
+2025-08-21 23:39:19,218 - asyncio - ERROR - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x7f24c4b34e50>, 10734.570625434)])']
+connector: <aiohttp.connector.TCPConnector object at 0x7f24c5123bd0>
+2025-08-21 23:39:21,959 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 23:39:21,959 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 23:39:21,959 - discord.client - INFO - logging in using static token
+2025-08-21 23:39:22,654 - cogs.expense_commands - INFO - Comandos do cog ExpenseCommands adicionados e sincronizados.
+2025-08-21 23:39:22,654 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-21 23:39:24,021 - discord.gateway - INFO - Shard ID None session has been invalidated.
+2025-08-21 23:39:29,338 - __main__ - ERROR - Erro fatal ao iniciar o bot: Shard ID None is requesting privileged intents that have not been explicitly enabled in the developer portal. It is recommended to go to https://discord.com/developers/applications/ and explicitly enable the privileged intents within your application's page. If this is not possible, then consider disabling the privileged intents instead.
+2025-08-21 23:39:29,338 - __main__ - INFO - Bot finalizado
+2025-08-21 23:39:29,353 - asyncio - ERROR - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x7f32a62d8ec0>, 10745.539513723)])']
+connector: <aiohttp.connector.TCPConnector object at 0x7f32a62f5d10>
+2025-08-21 23:41:54,412 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 23:41:54,420 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 23:41:54,423 - discord.client - INFO - logging in using static token
+2025-08-21 23:41:55,035 - cogs.expense_commands - INFO - Comandos do cog ExpenseCommands adicionados e sincronizados.
+2025-08-21 23:41:55,035 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-21 23:41:55,296 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 487c2c8eb5c6fbabe146e587444e16ae).
+2025-08-21 23:41:57,300 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-21 23:41:57,300 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-21 23:41:58,662 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 23:41:58,663 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 23:41:58,663 - discord.client - INFO - logging in using static token
+2025-08-21 23:41:59,129 - cogs.expense_commands - INFO - Comandos do cog ExpenseCommands adicionados e sincronizados.
+2025-08-21 23:41:59,129 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-21 23:41:59,328 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 4b7c62c7645a7cac4cc466d206344f75).
+2025-08-21 23:42:01,332 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-21 23:42:01,332 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-21 23:47:39,375 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 23:47:39,376 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 23:47:39,376 - discord.client - INFO - logging in using static token
+2025-08-21 23:47:40,009 - cogs.expense_commands - INFO - Cog ExpenseCommands adicionado.
+2025-08-21 23:47:40,236 - cogs.expense_commands - INFO - Sincronizados 4 comando(s) slash globalmente.
+2025-08-21 23:47:40,236 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-21 23:47:40,782 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 9989d52156d8dac3e383e40977d4b6d5).
+2025-08-21 23:47:41,842 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-21 23:47:41,843 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-21 23:47:41,844 - discord.client - INFO - logging in using static token
+2025-08-21 23:47:42,357 - cogs.expense_commands - INFO - Cog ExpenseCommands adicionado.
+2025-08-21 23:47:42,821 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-21 23:47:42,821 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-21 23:48:40,300 - cogs.expense_commands - INFO - Sincronizados 4 comando(s) slash globalmente.
+2025-08-21 23:48:40,300 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-21 23:48:40,600 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 7dba6dfe112bee2591d9707696e213c4).
+2025-08-21 23:48:42,603 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-21 23:48:42,603 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-21 23:49:44,889 - discord.app_commands.tree - ERROR - Ignoring exception in command 'registrar'
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 858, in _do_call
+    return await self._callback(self.binding, interaction, **params)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/cogs/expense_commands.py", line 41, in registrar_despesa
+    await interaction.response.defer()
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/interactions.py", line 859, in defer
+    response = await adapter.create_interaction_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/webhook/async_.py", line 224, in request
+    raise NotFound(response, data)
+discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/tree.py", line 1310, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 877, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'registrar' raised an exception: NotFound: 404 Not Found (error code: 10062): Unknown interaction
+2025-08-21 23:49:49,316 - cogs.expense_commands - ERROR - Erro ao registrar despesa: Erro desconhecido do Apps Script
+2025-08-21 23:53:41,220 - discord.app_commands.tree - ERROR - Ignoring exception in command 'registrar'
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 858, in _do_call
+    return await self._callback(self.binding, interaction, **params)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/cogs/expense_commands.py", line 41, in registrar_despesa
+    await interaction.response.defer()
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/interactions.py", line 859, in defer
+    response = await adapter.create_interaction_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/webhook/async_.py", line 224, in request
+    raise NotFound(response, data)
+discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/tree.py", line 1310, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 877, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'registrar' raised an exception: NotFound: 404 Not Found (error code: 10062): Unknown interaction
+2025-08-21 23:53:44,050 - cogs.expense_commands - ERROR - Erro ao registrar despesa: Erro desconhecido do Apps Script
+2025-08-21 23:54:48,845 - discord.app_commands.tree - ERROR - Ignoring exception in command 'registrar'
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 858, in _do_call
+    return await self._callback(self.binding, interaction, **params)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/cogs/expense_commands.py", line 41, in registrar_despesa
+    await interaction.response.defer()
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/interactions.py", line 859, in defer
+    response = await adapter.create_interaction_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/webhook/async_.py", line 224, in request
+    raise NotFound(response, data)
+discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/tree.py", line 1310, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 877, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'registrar' raised an exception: NotFound: 404 Not Found (error code: 10062): Unknown interaction
+2025-08-21 23:54:51,177 - cogs.expense_commands - ERROR - Erro ao registrar despesa: Erro desconhecido do Apps Script
+2025-08-21 23:59:46,960 - discord.app_commands.tree - ERROR - Ignoring exception in command 'registrar'
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 858, in _do_call
+    return await self._callback(self.binding, interaction, **params)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/cogs/expense_commands.py", line 41, in registrar_despesa
+    await interaction.response.defer()
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/interactions.py", line 859, in defer
+    response = await adapter.create_interaction_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/webhook/async_.py", line 224, in request
+    raise NotFound(response, data)
+discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/tree.py", line 1310, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 877, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'registrar' raised an exception: NotFound: 404 Not Found (error code: 10062): Unknown interaction
+2025-08-21 23:59:49,073 - cogs.expense_commands - ERROR - Erro ao registrar despesa: Erro desconhecido do Apps Script
+2025-08-22 11:12:54,901 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-22 11:12:54,902 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-22 11:12:54,902 - discord.client - INFO - logging in using static token
+2025-08-22 11:12:55,355 - cogs.expense_commands - INFO - Cog ExpenseCommands adicionado.
+2025-08-22 11:12:55,560 - cogs.expense_commands - INFO - Sincronizados 4 comando(s) slash globalmente.
+2025-08-22 11:12:55,560 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-22 11:12:55,806 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: be763ff5ef5c5d90f63a4441b33029a4).
+2025-08-22 11:12:57,810 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-22 11:12:57,810 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-22 11:13:03,066 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-22 11:13:03,066 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-22 11:13:03,066 - discord.client - INFO - logging in using static token
+2025-08-22 11:13:03,725 - cogs.expense_commands - INFO - Cog ExpenseCommands adicionado.
+2025-08-22 11:13:32,465 - cogs.expense_commands - INFO - Despesa registrada por hugin18.: anel - R$ 50
+2025-08-22 11:13:55,628 - cogs.expense_commands - INFO - Sincronizados 4 comando(s) slash globalmente.
+2025-08-22 11:13:55,628 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-22 11:13:55,855 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 63d4770b017c1d8f42d6779b7fed88f4).
+2025-08-22 11:13:57,863 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-22 11:13:57,863 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-22 11:14:14,849 - discord.app_commands.tree - ERROR - Ignoring exception in command 'registrar'
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 858, in _do_call
+    return await self._callback(self.binding, interaction, **params)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/cogs/expense_commands.py", line 41, in registrar_despesa
+    await interaction.response.defer()
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/interactions.py", line 859, in defer
+    response = await adapter.create_interaction_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/webhook/async_.py", line 224, in request
+    raise NotFound(response, data)
+discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/tree.py", line 1310, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 877, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'registrar' raised an exception: NotFound: 404 Not Found (error code: 10062): Unknown interaction
+2025-08-22 11:14:18,519 - cogs.expense_commands - INFO - Despesa registrada por hugin18.: anel - R$ 50
+2025-08-22 11:37:38,139 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 63d4770b017c1d8f42d6779b7fed88f4.
+2025-08-22 11:44:38,082 - discord.gateway - INFO - Shard ID None has successfully RESUMED session be763ff5ef5c5d90f63a4441b33029a4.
+2025-08-22 11:57:03,730 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 63d4770b017c1d8f42d6779b7fed88f4.
+2025-08-22 12:39:55,141 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-22 12:39:55,142 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-22 12:39:55,144 - discord.client - INFO - logging in using static token
+2025-08-22 12:39:55,601 - cogs.expense_commands - INFO - Cog ExpenseCommands adicionado.
+2025-08-22 12:39:55,963 - cogs.expense_commands - INFO - Sincronizados 4 comando(s) slash globalmente.
+2025-08-22 12:39:55,963 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-22 12:39:56,198 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 8487cf2cd3bbe46aec6c69fba1ddb061).
+2025-08-22 12:39:57,627 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-22 12:39:57,627 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-22 12:39:57,627 - discord.client - INFO - logging in using static token
+2025-08-22 12:39:58,119 - cogs.expense_commands - INFO - Cog ExpenseCommands adicionado.
+2025-08-22 12:39:58,203 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-22 12:39:58,203 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-22 12:40:39,754 - cogs.expense_commands - INFO - Despesa registrada por hugin18.: anel - R$ 50
+2025-08-22 12:40:55,841 - cogs.expense_commands - INFO - Sincronizados 4 comando(s) slash globalmente.
+2025-08-22 12:40:55,841 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-22 12:40:56,435 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 6b2629f494b071f5b2244a51f35772b5).
+2025-08-22 12:40:58,443 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-22 12:40:58,443 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-22 12:55:20,922 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 8487cf2cd3bbe46aec6c69fba1ddb061.
+2025-08-22 13:07:41,268 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 8487cf2cd3bbe46aec6c69fba1ddb061.
+2025-08-22 14:05:11,075 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-22 14:05:11,077 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-22 14:05:11,077 - discord.client - INFO - logging in using static token
+2025-08-22 14:05:11,514 - cogs.expense_commands - INFO - Cog ExpenseCommands adicionado.
+2025-08-22 14:06:01,940 - cogs.expense_commands - INFO - Sincronizados 4 comando(s) slash globalmente.
+2025-08-22 14:06:01,940 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-22 14:06:02,435 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 5e3f250ceb7aaddb965ecfa89ebdcf79).
+2025-08-22 14:06:04,439 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-22 14:06:04,439 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-22 14:18:42,262 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-22 14:18:42,262 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-22 14:18:42,262 - discord.client - INFO - logging in using static token
+2025-08-22 14:18:42,721 - cogs.expense_commands - INFO - Cog ExpenseCommands adicionado.
+2025-08-22 14:19:40,210 - cogs.expense_commands - INFO - Sincronizados 4 comando(s) slash globalmente.
+2025-08-22 14:19:40,210 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-22 14:19:40,473 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: ca752222957ec58fd4bf30261343b26c).
+2025-08-22 14:19:42,476 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-22 14:19:42,477 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-22 14:28:21,911 - discord.app_commands.tree - ERROR - Ignoring exception in command 'registrar'
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 858, in _do_call
+    return await self._callback(self.binding, interaction, **params)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/cogs/expense_commands.py", line 41, in registrar_despesa
+    await interaction.response.defer()
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/interactions.py", line 859, in defer
+    response = await adapter.create_interaction_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/webhook/async_.py", line 224, in request
+    raise NotFound(response, data)
+discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/tree.py", line 1310, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 877, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'registrar' raised an exception: NotFound: 404 Not Found (error code: 10062): Unknown interaction
+2025-08-22 14:28:27,994 - discord.gateway - INFO - Shard ID None has successfully RESUMED session ca752222957ec58fd4bf30261343b26c.
+2025-08-22 15:30:26,286 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-22 15:30:26,287 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-22 15:30:26,288 - discord.client - INFO - logging in using static token
+2025-08-22 15:30:26,718 - cogs.expense_commands - INFO - Cog ExpenseCommands adicionado.
+2025-08-22 15:31:26,762 - cogs.expense_commands - INFO - Sincronizados 4 comando(s) slash globalmente.
+2025-08-22 15:31:26,763 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-22 15:31:26,982 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: f320273d6754a588f1e01987ac55e8c5).
+2025-08-22 15:31:28,985 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-22 15:31:28,985 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-22 15:33:30,532 - discord.app_commands.tree - ERROR - Ignoring exception in command 'registrar'
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 858, in _do_call
+    return await self._callback(self.binding, interaction, **params)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/cogs/expense_commands.py", line 41, in registrar_despesa
+    await interaction.response.defer()
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/interactions.py", line 859, in defer
+    response = await adapter.create_interaction_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/webhook/async_.py", line 224, in request
+    raise NotFound(response, data)
+discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/tree.py", line 1310, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 877, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'registrar' raised an exception: NotFound: 404 Not Found (error code: 10062): Unknown interaction
+2025-08-22 16:23:09,234 - discord.gateway - INFO - Shard ID None has successfully RESUMED session f320273d6754a588f1e01987ac55e8c5.
+2025-08-22 16:38:44,228 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-22 16:38:44,229 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-22 16:38:44,229 - discord.client - INFO - logging in using static token
+2025-08-22 16:38:44,677 - cogs.expense_commands - INFO - Cog ExpenseCommands adicionado.
+2025-08-22 16:39:44,159 - cogs.expense_commands - INFO - Sincronizados 4 comando(s) slash globalmente.
+2025-08-22 16:39:44,159 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-22 16:39:44,331 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 070b3d858b2b968bd1a8017779b7c6e1).
+2025-08-22 16:39:46,344 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-22 16:39:46,344 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-22 17:42:43,820 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-22 17:42:43,822 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-22 17:42:43,822 - discord.client - INFO - logging in using static token
+2025-08-22 17:42:44,166 - cogs.expense_commands - INFO - Cog ExpenseCommands adicionado.
+2025-08-22 17:42:44,513 - cogs.expense_commands - INFO - Sincronizados 4 comando(s) slash globalmente.
+2025-08-22 17:42:44,513 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-22 17:42:44,693 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: d14902819222a193f022b58c61fc075a).
+2025-08-22 17:42:46,697 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-22 17:42:46,697 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-22 18:20:38,195 - cogs.expense_commands - INFO - Despesa registrada por hugin18.: anel - R$ 20
+2025-08-22 18:27:01,898 - discord.app_commands.tree - ERROR - Ignoring exception in command 'registrar'
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 858, in _do_call
+    return await self._callback(self.binding, interaction, **params)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/cogs/expense_commands.py", line 41, in registrar_despesa
+    await interaction.response.defer()
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/interactions.py", line 859, in defer
+    response = await adapter.create_interaction_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/webhook/async_.py", line 224, in request
+    raise NotFound(response, data)
+discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/tree.py", line 1310, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/workspace/.pythonlibs/lib/python3.11/site-packages/discord/app_commands/commands.py", line 877, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'registrar' raised an exception: NotFound: 404 Not Found (error code: 10062): Unknown interaction
+2025-08-22 18:27:14,552 - discord.gateway - INFO - Shard ID None has successfully RESUMED session d14902819222a193f022b58c61fc075a.
+2025-08-22 18:55:45,869 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-22 18:55:45,874 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-22 18:55:45,875 - discord.client - INFO - logging in using static token
+2025-08-22 18:55:46,334 - cogs.expense_commands - INFO - Cog ExpenseCommands adicionado.
+2025-08-22 18:55:46,573 - cogs.expense_commands - INFO - Sincronizados 4 comando(s) slash globalmente.
+2025-08-22 18:55:46,573 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-22 18:55:46,760 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 1cd1899801b6059e2f02bc058747281b).
+2025-08-22 18:55:48,785 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-22 18:55:48,785 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-22 19:18:59,927 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-22 19:18:59,928 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-22 19:18:59,928 - discord.client - INFO - logging in using static token
+2025-08-22 19:19:00,428 - cogs.expense_commands - INFO - Cog ExpenseCommands adicionado.
+2025-08-22 19:19:42,268 - cogs.expense_commands - INFO - Sincronizados 4 comando(s) slash globalmente.
+2025-08-22 19:19:42,268 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-22 19:19:42,623 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: d79a6f6a18ea782394c24fdb0f2dec23).
+2025-08-22 19:19:44,626 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-22 19:19:44,626 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-22 19:22:03,031 - __main__ - INFO - Iniciando servidor Flask para manter o bot ativo...
+2025-08-22 19:22:03,033 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-22 19:22:03,033 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-22 19:22:03,033 - discord.client - INFO - logging in using static token
+2025-08-22 19:22:03,053 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:80
+ * Running on http://172.31.118.130:80
+2025-08-22 19:22:03,053 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-22 19:22:03,386 - cogs.expense_commands - INFO - Cog ExpenseCommands adicionado.
+2025-08-22 19:22:03,670 - cogs.expense_commands - INFO - Sincronizados 4 comando(s) slash globalmente.
+2025-08-22 19:22:03,671 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-22 19:22:03,916 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 5338e33ed87906591482aa51801e00b9).
+2025-08-22 19:22:05,920 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-22 19:22:05,921 - bot - INFO - Bot ID: 1407747933184458822
+2025-08-22 19:22:10,119 - werkzeug - INFO - 172.31.118.130 - - [22/Aug/2025 19:22:10] "HEAD / HTTP/1.1" 200 -
+2025-08-22 19:23:09,454 - __main__ - INFO - Iniciando servidor Flask para manter o bot ativo...
+2025-08-22 19:23:09,457 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-08-22 19:23:09,457 - __main__ - INFO - Iniciando Bot.controle...
+2025-08-22 19:23:09,458 - discord.client - INFO - logging in using static token
+2025-08-22 19:23:09,893 - cogs.expense_commands - INFO - Cog ExpenseCommands adicionado.
+2025-08-22 19:23:09,972 - discord.http - WARNING - We are being rate limited. PUT https://discord.com/api/v10/applications/1407747933184458822/commands responded with 429. Retrying in 25.14 seconds.
+2025-08-22 19:24:35,308 - cogs.expense_commands - INFO - Sincronizados 4 comando(s) slash globalmente.
+2025-08-22 19:24:35,308 - bot - INFO - Cog 'cogs.expense_commands' carregado com sucesso.
+2025-08-22 19:24:39,514 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: a5f2c1afd229593ef56176b1599c8705).
+2025-08-22 19:24:41,521 - bot - INFO - Controle.Bot#9928 está online e pronto!
+2025-08-22 19:24:41,521 - bot - INFO - Bot ID: 1407747933184458822
